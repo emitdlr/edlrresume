@@ -13,8 +13,12 @@
 
     /* header styles
    ------------------------------------------------------------------ */
+   header .banner-text {
+      width: 54%;
+      margin-left: 44%;
+   }
    header .banner-text h1 {
-      font: 80px/1.1em 'opensans-bold', sans-serif;
+      font: 62px/1.1em 'opensans-bold', sans-serif;
       letter-spacing: -1px;
       margin: 0 auto 12px auto;
    }
@@ -28,9 +32,16 @@
     /* header styles
    ------------------------------------------------------------------ */
    header .banner { padding-bottom: 12px; }
+   header .banner-text {
+      width: 56%;
+      margin-left: 42%;
+   }
    header .banner-text h1 {
-      font: 78px/1.1em 'opensans-bold', sans-serif;
-      letter-spacing: -1px;      
+      font: 52px/1.1em 'opensans-bold', sans-serif;
+      letter-spacing: -1px;
+   }
+   header .banner-text h2 {
+      font: 19px/1.4em 'opensans-semibold', sans-serif;
    }
    header .banner-text h3 {
       font: 17px/1.9em 'librebaskerville-regular', serif;
@@ -96,6 +107,20 @@
 ---------------------------------------------------------------------- */
 
 @media only screen and (max-width: 767px) {
+
+   header .banner-text {
+      width: 100%;
+      margin-left: 0;
+      background: rgba(255, 255, 255, 0.82);
+      padding: 24px 18px;
+      border-radius: 6px;
+   }
+   header .banner-text h1 {
+      font: 44px/1.15em 'opensans-bold', sans-serif;
+   }
+   header .banner-text h2 {
+      font: 18px/1.4em 'opensans-semibold', sans-serif;
+   }
 
    /* mobile navigation
    -------------------------------------------------------------------- */
